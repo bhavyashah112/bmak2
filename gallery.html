@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - InkVision Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/gallery.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">InkVision Studio</div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Gallery Header -->
+    <section class="gallery-header">
+        <div class="container">
+            <h1>Our Tattoo Gallery</h1>
+            <p>Explore our collection of artistic masterpieces</p>
+        </div>
+    </section>
+
+    <!-- Gallery Categories -->
+    <section class="gallery-categories">
+        <div class="container">
+            <div class="category-filters">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="minimal">Minimal</button>
+                <button class="filter-btn" data-category="realistic">Realistic</button>
+                <button class="filter-btn" data-category="traditional">Traditional</button>
+                <button class="filter-btn" data-category="geometric">Geometric</button>
+                <button class="filter-btn" data-category="sleeve">Sleeve</button>
+            </div>
+
+            <div class="gallery-masonry">
+                <div class="gallery-item" data-category="minimal">
+                    <img src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?w=400&h=600&fit=crop" alt="Minimal Tattoo 1">
+                    <div class="item-overlay">
+                        <h3>Delicate Line Work</h3>
+                        <p>Minimal</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="realistic">
+                    <img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=400&h=500&fit=crop" alt="Realistic Portrait">
+                    <div class="item-overlay">
+                        <h3>Portrait Realism</h3>
+                        <p>Realistic</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="traditional">
+                    <img src="https://images.unsplash.com/photo-1590246814883-57c511a8c4db?w=400&h=550&fit=crop" alt="Traditional Eagle">
+                    <div class="item-overlay">
+                        <h3>Classic Eagle</h3>
+                        <p>Traditional</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="geometric">
+                    <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=400&h=450&fit=crop" alt="Geometric Pattern">
+                    <div class="item-overlay">
+                        <h3>Sacred Geometry</h3>
+                        <p>Geometric</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="sleeve">
+                    <img src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?w=400&h=700&fit=crop" alt="Full Sleeve">
+                    <div class="item-overlay">
+                        <h3>Nature Sleeve</h3>
+                        <p>Sleeve Design</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="minimal">
+                    <img src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?w=400&h=400&fit=crop" alt="Minimal Flower">
+                    <div class="item-overlay">
+                        <h3>Minimalist Rose</h3>
+                        <p>Minimal</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="realistic">
+                    <img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=400&h=600&fit=crop" alt="Realistic Animal">
+                    <div class="item-overlay">
+                        <h3>Wildlife Portrait</h3>
+                        <p>Realistic</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="geometric">
+                    <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=400&h=500&fit=crop" alt="Mandala Design">
+                    <div class="item-overlay">
+                        <h3>Mandala Art</h3>
+                        <p>Geometric</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+    <script src="js/gallery.js"></script>
+</body>
+</html>
